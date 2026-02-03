@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Slikapoteket - premium candy shop with curated selection, takeaway and delivery.">
+  <title>Slikapoteket</title>
+  <style>
+    /* Reset & basic styles */
+    * {margin:0; padding:0; box-sizing:border-box; font-family:'Helvetica Neue', sans-serif;}
+    body {background-color:#1a1a1a; color:#fff; line-height:1.6;}
+    a {text-decoration:none; color:inherit;}
+    img {max-width:100%; display:block;}
+    button {cursor:pointer;}
+
+    /* Layout */
+    .container {width:90%; max-width:1200px; margin:0 auto; padding:2rem 0;}
+    section {padding:4rem 0;}
+
+    /* Hero */
+    .hero {display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; min-height:100vh; background:linear-gradient(180deg, #2e1a0d, #1a1a1a);}
+    .hero h1 {font-size:3rem; margin-bottom:1rem; color:#ffd700;}
+    .hero p {font-size:1.5rem; margin-bottom:2rem; color:#fff;}
+    .hero .cta {display:flex; gap:1rem;}
+    .hero .cta a {background:#ffd700; color:#1a1a1a; padding:1rem 2rem; border-radius:8px; font-weight:bold; transition:0.3s;}
+    .hero .cta a:hover {background:#e6c200;}
+
+    /* Social proof */
+    .social-proof {background:#111; text-align:center;}
+    .social-proof h2 {margin-bottom:2rem; color:#ffd700;}
+    .testimonial {margin-bottom:1.5rem; font-style:italic;}
+
+    /* Why us */
+    .why-us {display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:2rem; text-align:center;}
+    .why-us div {background:#222; padding:2rem; border-radius:8px;}
+
+    /* Products */
+    .products {display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:2rem; text-align:center;}
+    .product {background:#222; padding:2rem; border-radius:8px;}
+
+    /* Redemption */
+    .redemption {text-align:center; background:#111; padding:4rem 2rem; color:#ffd700;}
+    .redemption p {font-size:1.2rem;}
+
+    /* Visit / Order CTA */
+    .visit {display:flex; flex-direction:column; align-items:center; text-align:center;}
+    .visit h2 {margin-bottom:1rem; color:#ffd700;}
+    .visit a {margin:0.5rem; background:#ffd700; color:#1a1a1a; padding:1rem 2rem; border-radius:8px; font-weight:bold; transition:0.3s;}
+    .visit a:hover {background:#e6c200;}
+    .map {width:100%; height:300px; margin-top:2rem;}
+    .hours {margin-top:1rem; text-align:left; background:#222; padding:1rem 2rem; border-radius:8px;}
+
+    /* Footer */
+    footer {background:#111; text-align:center; padding:2rem;}
+    footer p {margin-bottom:1rem;}
+    footer a {margin:0 0.5rem; color:#ffd700; transition:0.3s;}
+    footer a:hover {color:#e6c200;}
+
+    /* Responsive typography */
+    @media(max-width:768px){
+      .hero h1 {font-size:2.2rem;}
+      .hero p {font-size:1.2rem;}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <h1>Slik, gjort ordentligt.</h1>
+    <p>Oplev Slikapoteket – din lokale favorit for premium slik, takeaway og levering.</p>
+    <div class="cta">
+      <a href="#order">Bestil slik</a>
+      <a href="#visit">Besøg butikken</a>
+    </div>
+  </section>
+
+  <!-- SOCIAL PROOF -->
+  <section class="social-proof container">
+    <h2>Hvad kunder siger</h2>
+    <p class="testimonial">"Altid sød betjening og lækkert udvalg!"</p>
+    <p class="testimonial">"Fantastisk service – min lokale slikbutik!"</p>
+    <p class="testimonial">"Flot butik, kvalitet i top – altid friskt!"</p>
+  </section>
+
+  <!-- WHY SLIKAPOTEKET -->
+  <section class="why-us container">
+    <div>
+      <h3>Kvalitet & Udvalg</h3>
+      <p>Omhyggeligt udvalgt slik, friskt hver dag, kun det bedste for vores kunder.</p>
+    </div>
+    <div>
+      <h3>Atmosfære & Service</h3>
+      <p>En ren, rolig butik med venligt personale, der virkelig bryder sig om kunderne.</p>
+    </div>
+    <div>
+      <h3>Lokal kærlighed</h3>
+      <p>Vi er stolte af at være din lokale favorit, hvor kunder kommer igen og igen.</p>
+    </div>
+  </section>
+
+  <!-- PRODUCTS / EXPERIENCE -->
+  <section class="products container">
+    <div class="product">
+      <h3>Bland-selv slik</h3>
+      <p>Skab din egen favoritblanding fra vores brede udvalg.</p>
+    </div>
+    <div class="product">
+      <h3>Klassikerne</h3>
+      <p>De tidløse favoritter, alle elsker.</p>
+    </div>
+    <div class="product">
+      <h3>Favoritter</h3>
+      <p>Vores mest populære og anbefalede udvalg.</p>
+    </div>
+  </section>
+
+  <!-- REDEMPTION WITHOUT APOLOGY -->
+  <section class="redemption">
+    <h2>Velkommen til det nye Slikapoteket</h2>
+    <p>Vi sætter standarden højt, og du kan mærke kvaliteten fra første besøg. Dette er Slikapoteket i dag – friskt, premium og lokal.</p>
+  </section>
+
+  <!-- VISIT / ORDER CTA -->
+  <section class="visit container" id="visit">
+    <h2>Besøg eller bestil nu</h2>
+    <p>Adresse: Peter Bangs Vej 59, 2000 Frederiksberg</p>
+    <p>Telefon: 70 60 85 46</p>
+    <div class="hours">
+      <strong>Åbningstider:</strong>
+      <p>Mandag: 10–22</p>
+      <p>Tirsdag: 10–22</p>
+      <p>Onsdag: 10–22</p>
+      <p>Torsdag: 10–22</p>
+      <p>Fredag: 10–22</p>
+      <p>Lørdag: 10–22</p>
+      <p>Søndag: 10–22</p>
+    </div>
+    <div>
+      <a href="#">Bestil online</a>
+      <a href="#">Få vejledning til butikken</a>
+    </div>
+    <iframe class="map" src="https://maps.google.com/maps?q=Peter%20Bangs%20Vej%2059%2C%202000%20Frederiksberg&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed" frameborder="0" allowfullscreen></iframe>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Slikapoteket</p>
+    <p>Følg os:</p>
+    <a href="#">Instagram</a>
+    <a href="#">Facebook</a>
+    <a href="#">TikTok</a>
+  </footer>
+
+</body>
+</html>
